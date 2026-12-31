@@ -1,6 +1,6 @@
-# Just Dance 2021 PC
+# Just Dance KIWI
 ![JustDance](Logo.png)
-- The Just Dance 2021 fanmade game on Clicteam Fusion 2.5+ engine.
+- Just Dance for PC!
 ## System Requirements
 <table>
 <tr><td>OS</td><td>Windows XP/7/8/8.1/10</td></tr>
