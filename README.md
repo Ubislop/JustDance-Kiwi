@@ -1,5 +1,5 @@
 # Just Dance KIWI
-<img width="2000" height="2000" alt="image" src="https://github.com/user-attachments/assets/bb1bd48b-6f00-4a89-9bf3-2958e14748a7" />
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/bb1bd48b-6f00-4a89-9bf3-2958e14748a7" />
 
 - Just Dance for PC!
 ## System Requirements
