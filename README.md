@@ -1,5 +1,6 @@
 # Just Dance KIWI
-![JustDance](Logo.png)
+<img width="2000" height="2000" alt="image" src="https://github.com/user-attachments/assets/bb1bd48b-6f00-4a89-9bf3-2958e14748a7" />
+
 - Just Dance for PC!
 ## System Requirements
 <table>
